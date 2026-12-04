@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { describe, expect, it, vi } from 'vitest'
 import { autoCheckEnabled, createUpdater, setAutoCheck, type DownloadEvent, type UpdateHandle } from '../src/io/updater'
 

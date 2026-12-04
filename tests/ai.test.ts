@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { branchOutline, expandMessages, generateMessages, MAX_SOURCE_CHARS } from '../src/plugins/builtin/ai/prompts'
 import { buildRequest, chat, MAP_MAX_TOKENS, MAX_MAP_IDEAS, parseAiJson, parseItems, parseResponse, parseTree, type AiConfig } from '../src/plugins/builtin/ai/client'

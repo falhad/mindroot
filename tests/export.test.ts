@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { describe, expect, it } from 'vitest'
 import { fromOpml } from '../src/core/import/opml'
 import { toHtml } from '../src/core/export/html'

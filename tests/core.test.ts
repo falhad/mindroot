@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { describe, expect, it } from 'vitest'
 import { produce } from 'immer'
 import { computeLayout, hitTest, navigate } from '../src/core/layout'

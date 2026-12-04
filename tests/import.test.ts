@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { zipSync, strToU8 } from 'fflate'
 import { describe, expect, it } from 'vitest'
 import { fromFreeMind } from '../src/core/import/freemind'

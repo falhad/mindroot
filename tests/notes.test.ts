@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { describe, expect, it } from 'vitest'
 import { renderNotes } from '../src/core/mdnotes'
 import { MAX_ATTACHMENT, addAttachment, attachmentExt, downloadName, formatSize, isOpenable } from '../src/io/attachments'

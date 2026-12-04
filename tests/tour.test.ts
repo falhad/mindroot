@@ -1,3 +1,4 @@
+// @vitest-environment jsdom
 import { beforeEach, describe, expect, it } from 'vitest'
 import { endTour, nextStep, startTour, tourEvent, tourSteps, TOUR_KEY, useTour } from '../src/state/tour'
 
