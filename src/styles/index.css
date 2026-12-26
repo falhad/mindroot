@@ -347,10 +347,10 @@ kbd {
   font-weight: 650;
   cursor: pointer;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.12s;
+  transition: border-color 0.12s;
 }
 .collapse-dot:hover {
-  transform: scale(1.12);
+  border-color: var(--ink);
 }
 /* Button on an expanded node: appears on hover / selection (always on touch screens). */
 .collapse-btn {
@@ -367,17 +367,15 @@ kbd {
   cursor: pointer;
   box-shadow: var(--shadow-sm);
   opacity: 0;
-  transform: scale(0.8);
-  transition: opacity 0.12s, transform 0.12s;
 }
 .node:hover > .collapse-btn,
 .node.selected > .collapse-btn,
 .collapse-btn:focus-visible {
   opacity: 1;
-  transform: none;
 }
 .collapse-btn:hover {
-  transform: scale(1.12) !important;
+  border-color: var(--ink);
+  transition: border-color 0.12s;
 }
 .node.dragging > .collapse-btn {
   display: none;
